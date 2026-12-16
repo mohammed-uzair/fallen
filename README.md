@@ -1,6 +1,7 @@
 # fallen
-A library to detect falls, frequent falls and shakes in Android devices, store data in local database and display notifications. Also a public API
-to get all the events from the database, you can get filter list of events as well.
+Fallen is a senior-focused safety app and library for Android. It detects frequent falls and high-impact falls, notifies the user's emergency contacts and, when necessary, notifies emergency services.
+
+Under the hood, the library detects falls, frequent falls and shakes from the device sensors, stores the events in a local database and displays notifications. It also has a public API to get all the events from the database, and you can get a filtered list of events as well.
 
 Fallen also detects frequent falls, meaning any fall that happens again within 5 seconds of the earlier fall. You can also change its values.
 
